@@ -21,7 +21,7 @@ Entender el problema permite definir cuál es la situación actual y poder visua
 >>> + Mínimo: Valor más pequeño que acepta o puede tomar una variable <a id="footnote-1-ref" href="#footnote-1">[1]</a>. 
 >>> + Vértice de una parábola: es el punto más bajo o más alto en una parábola. 
 >> + Algoritmos: Verificar si ya existen algoritmos para resolver problemas de este tipo. 
->>> + Aplicar el teorema sobre el valor máximo o mínimo de una función cuadrática <a id="footnote-1-ref" href="#footnote-2">[2]</a>.
+>>> + Aplicar el teorema sobre el valor máximo o mínimo de una función cuadrática <a id="footnote-2-ref" href="#footnote-2">[2]</a>.
 
 Una vez entendido el problema, debería ser relativamente fácil: 
 
@@ -63,7 +63,7 @@ Si se elige la Solución 1, 2 o 4 existe la posibilidad de que esa solución só
 9789587627206. <a href="#footnote-1-ref">&#8617;</a> 
 </p>
 <p id="footnote-2">
-   2. Jeffery A Cole y col. Álgebra y Trigonometrıa con Geometrıa Analıtica. Cengage Learning Editores, 2011. <a href="#footnote-2-ref">&#8617;</a>
+   2. Jeffery A Cole y col. Álgebra y Trigonometría con Geometría Analítica. Cengage Learning Editores, 2011. <a href="#footnote-2-ref">&#8617;</a>
 </p>
 
 
