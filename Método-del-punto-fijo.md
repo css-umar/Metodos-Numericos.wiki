@@ -1,7 +1,7 @@
 # Método del Punto Fijo
 Sea la ecuación:
 
-![ec1]
+![]http://chart.apis.google.com/chart?cht=tx&chl=f(x)=0
 
 de la cual se desea encontrar la raiz real ![\bar{x}].
 
@@ -489,4 +489,12 @@ plt.show()
 [x_0]: http://chart.apis.google.com/chart?cht=tx&chl=x_0
 [x_1]: http://chart.apis.google.com/chart?cht=tx&chl=x_1
 [g(x_0)=x_1]: http://chart.apis.google.com/chart?cht=tx&chl=g(x_0)=x_1
-[x_1=x_0]: http://chart.apis.google.com/chart?cht=tx&chl=x_1=x_1
+[x_1=x_0]: http://chart.apis.google.com/chart?cht=tx&chl=x_1=x_0
+[f(x_0)=0]:http://chart.apis.google.com/chart?cht=tx&chl=f(x_0)=0
+[(x_0)]:http://chart.apis.google.com/chart?cht=tx&chl=(x_0)
+[x_1\not=x_0]:http://chart.apis.google.com/chart?cht=tx&chl=x_1\not=x_0
+[x_2]:http://chart.apis.google.com/chart?cht=tx&chl=x_2
+[x_2=g(x_1)]:http://chart.apis.google.com/chart?cht=tx&chl=x_2
+[x_2=g(x_1)]:http://chart.apis.google.com/chart?cht=tx&chl=x_2=g(x_1)
+[d=\lvert x_n-x_{n-1}\rvert \leq \epsilon]: http://chart.apis.google.com/chart?cht=tx&chl=d=\lvert x_n-x_{n-1}\rvert \leq \epsilon
+
