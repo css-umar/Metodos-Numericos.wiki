@@ -28,7 +28,7 @@ de la cual se desea encontrar la raiz real ![\bar{x}].
 
 >> El proceso se repite n veces, o bien, hasta que ![d] o ![abs(f)]. Lo que suceda primero.
 
->> _Por otro lado, para determinar si la sucesión ![x_0, x_1, x_2,\ldots,x_n] está convergiendo o divergiendo de ![\bar{x}], se puede calcular la sucesión ![f(x_0), f(x_1), f(x_2),\ldots, f(x_n)]. Si la sucesión tiende a cero, el algoritmo está convergiendo a ![\bar{x}], de ser el caso contrario, se dice que el algoritmo está  divergiendo de ![\bar{x}]._
+>> _Por otro lado, para determinar si la sucesión ![sus1] está convergiendo o divergiendo de ![\bar{x}], se puede calcular la sucesión ![sus2]. Si la sucesión tiende a cero, el algoritmo está convergiendo a ![\bar{x}], de ser el caso contrario, se dice que el algoritmo está  divergiendo de ![\bar{x}]._
 
 
 
@@ -493,10 +493,10 @@ plt.show()
 [x_1\not=x_0]:http://chart.apis.google.com/chart?cht=tx&chl=x_1\not=x_0
 [x_2]:http://chart.apis.google.com/chart?cht=tx&chl=x_2
 [x_2=g(x_1)]:http://chart.apis.google.com/chart?cht=tx&chl=x_2=g(x_1)
-[d]: http://chart.apis.google.com/chart?cht=tx&chl=d=\lvert x_n-x_{n-1}\rvert \leq \epsilon
+[d]::http://chart.apis.google.com/chart?cht=tx&chl=d=\lvert x_n-x_{n-1}\rvert \leq \epsilon
 [abs(f)]: http://chart.apis.google.com/chart?cht=tx&chl=\lvert f(x_i) \rvert \leq \epsilon
-[x_0, x_1, x_2,\ldots,x_n]: http://chart.apis.google.com/chart?cht=tx&chl=x_0, x_1, x_2,\ldots,x_n
-[f(x_0), f(x_1), f(x_2),\ldots, f(x_n)]: http://chart.apis.google.com/chart?cht=tx&chl=f(x_0), f(x_1), f(x_2),\ldots, f(x_n)
+[sus1]: http://chart.apis.google.com/chart?cht=tx&chl=x_0, x_1, x_2,\ldots,x_n
+[sus2: http://chart.apis.google.com/chart?cht=tx&chl=f(x_0), f(x_1), f(x_2),\ldots, f(x_n)
 [f(x)= 2x^2-x-5]: http://chart.apis.google.com/chart?cht=tx&chl=2x^2-x-5
 [g(x)_1 = 2x^2 - 5]: http://chart.apis.google.com/chart?cht=tx&chl=g(x)_1 = 2x^2 - 5
 [g(x)_2 = \dfrac{5}{(2x-1)}]: http://chart.apis.google.com/chart?cht=tx&chl=g(x)_2 = \dfrac{5}{(2x-1)}
