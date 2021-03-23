@@ -415,7 +415,7 @@ plt.show()
 
 
     
-![png](output_32_0.png)
+![png](https://github.com/css-umar/Metodos-Numericos/blob/master/Images/output_32_0.png)
     
 
 
@@ -481,6 +481,6 @@ plt.show()
 
 
     
-![png](output_37_0.png)
+![png](https://github.com/css-umar/Metodos-Numericos/blob/master/Images/output_37_0.png)
     
 
