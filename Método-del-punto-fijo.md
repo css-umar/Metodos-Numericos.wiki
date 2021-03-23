@@ -8,15 +8,15 @@ de la cual se desea encontrar la raiz real ![\bar{x}].
 
 **Paso 1:** Hay que transformar la ecuación anterior a una forma equivalente:
 
-$$x=g(x)$$
+![x=g(x)]
 
-**Paso 2:** Una vez obtenida la forma equivalente, se tantea una raíz $(x_0)$ 
+**Paso 2:** Una vez obtenida la forma equivalente, se tantea una raíz ![x_0]. 
 
-**Paso 3:** Se evalúa la forma equivalente en $x_0$ y se obtiene $x_1$:
+**Paso 3:** Se evalúa la forma equivalente en ![x_0] y se obtiene ![x_1]:
 
-$$g(x_0)=x_1$$
+![g(x_0)=x_1]
 
-**Paso 4:** Comparar el valor de $x_1$ con el $x_0$
+**Paso 4:** Comparar el valor de ![x_1] con el ![x_0]
 
 > **Caso 1. $x_1=x_0$**
 >> El problema queda concluido. Se ha elegido como valor inicial $(x_0)$ una raíz, es decir, que al evaluar la función original, se tiene que $f(x_0)=0$.
@@ -485,3 +485,8 @@ plt.show()
     
 [ec1]: http://chart.apis.google.com/chart?cht=tx&chl=f(x)=0
 [\bar{x}]: http://chart.apis.google.com/chart?cht=tx&chl=\bar{x}
+[x=g(x)]: http://chart.apis.google.com/chart?cht=tx&chl=x=g(x)
+[x_0]: http://chart.apis.google.com/chart?cht=tx&chl=x_0
+[x_1]: http://chart.apis.google.com/chart?cht=tx&chl=x_1
+[g(x_0)=x_1]: http://chart.apis.google.com/chart?cht=tx&chl=g(x_0)=x_1
+[x_1=x_0]: http://chart.apis.google.com/chart?cht=tx&chl=x_1=x_1
