@@ -496,8 +496,8 @@ plt.show()
 [d=\lvert x_n-x_{n-1}\rvert \leq \epsilon]: http://chart.apis.google.com/chart?cht=tx&chl=d=\lvert x_n-x_{n-1}\rvert \leq \epsilon
 [\lvert f(x_i) \rvert \leq \epsilon]: http://chart.apis.google.com/chart?cht=tx&chl=\lvert f(x_i) \rvert \leq \epsilon
 [x_0, x_1, x_2,\ldots,x_n]: http://chart.apis.google.com/chart?cht=tx&chl=x_0, x_1, x_2,\ldots,x_n
-[f(x_0), f(x_1), f(x_2),\ldots, f(x_n)]:  http://chart.apis.google.com/chart?cht=tx&chl=f(x_0), f(x_1), f(x_2),\ldots, f(x_n)
-[f(x)= 2x^2-x-5]: f(x)= http://chart.apis.google.com/chart?cht=tx&chl=2x^2-x-5
-[g(x)_1 = 2x^2 - 5]: f(x)= http://chart.apis.google.com/chart?cht=tx&chl=g(x)_1 = 2x^2 - 5
-[g(x)_2 = \dfrac{5}{(2x-1)}]: f(x)= http://chart.apis.google.com/chart?cht=tx&chl=g(x)_2 = \dfrac{5}{(2x-1)}
-[g(x)_3 = \sqrt{\dfrac{x + 5}{2}}]: f(x)= http://chart.apis.google.com/chart?cht=tx&chl=g(x)_3 = \sqrt{\dfrac{x + 5}{2}}
+[f(x_0), f(x_1), f(x_2),\ldots, f(x_n)]: http://chart.apis.google.com/chart?cht=tx&chl=f(x_0), f(x_1), f(x_2),\ldots, f(x_n)
+[f(x)= 2x^2-x-5]: http://chart.apis.google.com/chart?cht=tx&chl=2x^2-x-5
+[g(x)_1 = 2x^2 - 5]: http://chart.apis.google.com/chart?cht=tx&chl=g(x)_1 = 2x^2 - 5
+[g(x)_2 = \dfrac{5}{(2x-1)}]: http://chart.apis.google.com/chart?cht=tx&chl=g(x)_2 = \dfrac{5}{(2x-1)}
+[g(x)_3 = \sqrt{\dfrac{x + 5}{2}}]: http://chart.apis.google.com/chart?cht=tx&chl=g(x)_3 = \sqrt{\dfrac{x + 5}{2}}
