@@ -1,7 +1,7 @@
 # Método del Punto Fijo
 Sea la ecuación:
 
-![f]http://chart.apis.google.com/chart?cht=tx&chl=f(x)=0
+![ec1]
 
 de la cual se desea encontrar la raiz real ![\bar{x}].
 
@@ -18,15 +18,13 @@ de la cual se desea encontrar la raiz real ![\bar{x}].
 
 **Paso 4:** Comparar el valor de ![x_1] con el ![x_0]
 
-> **Caso 1. $x_1=x_0$**
->> El problema queda concluido. Se ha elegido como valor inicial $(x_0)$ una raíz, es decir, que al evaluar la función original, se tiene que $f(x_0)=0$.
+> **Caso 1. ![x_1=x_0]**
+>> El problema queda concluido. Se ha elegido como valor inicial ![(x_0)] una raíz, es decir, que al evaluar la función original, se tiene que ![f(x_0)=0].
 
-> **Caso 2. $x_1\not=x_0 $**
->> Se procede a evaluar nuevamente la función equivalente, pero ahora en $x_1$, con lo cual se obtiene $x_2$:
+> **Caso 2. ![x_1\not=x_0]**
+>> Se procede a evaluar nuevamente la función equivalente, pero ahora en ![x_1], con lo cual se obtiene ![x_2]:
 
-$$\begin{equation} 
-x_2=g(x_1)
-\end{equation}$$
+![x_2=g(x_1)]
 
 >> El proceso se repite n veces, o bien, hasta que $d=\lvert x_n-x_{n-1}\rvert \leq \epsilon$ o $\lvert f(x_i) \rvert \leq \epsilon$. Lo que suceda primero.
 
