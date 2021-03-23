@@ -496,8 +496,8 @@ plt.show()
 
 [d]:http://chart.apis.google.com/chart?cht=tx&chl=d=|x_n-x_{n-1}| \leq \epsilon
 [abs(f)]: http://chart.apis.google.com/chart?cht=tx&chl=|f(x_i)| \leq \epsilon
-[sus1]: http://chart.apis.google.com/chart?cht=tx&chl=x_0, x_1, x_2,\ldots,x_n
-[sus2]: http://chart.apis.google.com/chart?cht=tx&chl=f(x_0), f(x_1), f(x_2),\ldots, f(x_n)
+[sus1]: http://chart.apis.google.com/chart?cht=tx&chl={x_0, x_1, x_2,\ldots,x_n}
+[sus2]: http://chart.apis.google.com/chart?cht=tx&chl={f(x_0), f(x_1), f(x_2),\ldots, f(x_n)}
 [f]: http://chart.apis.google.com/chart?cht=tx&chl=2x^2-x-5
 [g(x)_1]: http://chart.apis.google.com/chart?cht=tx&chl=g(x)_1 = 2x^2 - 5
 [g(x)_2]: http://chart.apis.google.com/chart?cht=tx&chl=g(x)_2 = \dfrac{5}{(2x-1)}
