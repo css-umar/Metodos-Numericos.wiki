@@ -485,4 +485,4 @@ plt.show()
     
 ![png](https://github.com/css-umar/Metodos-Numericos/blob/master/Images/output_37_0.png)
     
-[ec1]: http://chart.apis.google.com/chart?cht=tx&chl=m=\frac{m_0}{\sqrt{1-{\frac{v^2}{c^2}}}}
+[ec1]: http://chart.apis.google.com/chart?cht=tx&chl=f(x)=0
