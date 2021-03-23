@@ -1,7 +1,7 @@
 # Método del Punto Fijo
 Sea la ecuación:
 
-![]http://chart.apis.google.com/chart?cht=tx&chl=f(x)=0
+![f]http://chart.apis.google.com/chart?cht=tx&chl=f(x)=0
 
 de la cual se desea encontrar la raiz real ![\bar{x}].
 
