@@ -494,8 +494,8 @@ plt.show()
 [x_2]:http://chart.apis.google.com/chart?cht=tx&chl=x_2
 [x_2=g(x_1)]:http://chart.apis.google.com/chart?cht=tx&chl=x_2=g(x_1)
 
-[d]:http://chart.apis.google.com/chart?cht=tx&chl=d=\lvert x_n-x_{n-1}\rvert \leq \epsilon
-[abs(f)]: http://chart.apis.google.com/chart?cht=tx&chl=\lvert f(x_i) \rvert \leq \epsilon
+[d]:http://chart.apis.google.com/chart?cht=tx&chl=d=|x_n-x_{n-1}| \leq \epsilon
+[abs(f)]: http://chart.apis.google.com/chart?cht=tx&chl=|f(x_i)| \leq \epsilon
 [sus1]: http://chart.apis.google.com/chart?cht=tx&chl=x_0, x_1, x_2,\ldots,x_n
 [sus2]: http://chart.apis.google.com/chart?cht=tx&chl=f(x_0), f(x_1), f(x_2),\ldots, f(x_n)
 [f]: http://chart.apis.google.com/chart?cht=tx&chl=2x^2-x-5
