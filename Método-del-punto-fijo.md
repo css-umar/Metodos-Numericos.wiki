@@ -26,7 +26,7 @@ de la cual se desea encontrar la raiz real ![\bar{x}].
 
 ![x_2=g(x_1)]
 
->> El proceso se repite n veces, o bien, hasta que $d=\lvert x_n-x_{n-1}\rvert \leq \epsilon$ o $\lvert f(x_i) \rvert \leq \epsilon$. Lo que suceda primero.
+>> El proceso se repite n veces, o bien, hasta que ![d=\lvert x_n-x_{n-1}\rvert \leq \epsilon$ o $\lvert f(x_i) \rvert \leq \epsilon]. Lo que suceda primero.
 
 >> _Por otro lado, para determinar si la sucesión ![x_0, x_1, x_2,\ldots,x_n] está convergiendo o divergiendo de ![\bar{x}], se puede calcular la sucesión ![f(x_0), f(x_1), f(x_2),\ldots, f(x_n)]. Si la sucesión tiende a cero, el algoritmo está convergiendo a ![\bar{x}], de ser el caso contrario, se dice que el algoritmo está  divergiendo de ![\bar{x}]._
 
