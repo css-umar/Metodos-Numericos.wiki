@@ -1,6 +1,8 @@
 # Método del Punto Fijo
 Sea la ecuación:
 
+![ec1]
+
 $$\begin{equation}f(x)=0\end{equation}$$
 
 de la cual se desea encontrar la raiz real $\bar{x}$.
@@ -483,4 +485,4 @@ plt.show()
     
 ![png](https://github.com/css-umar/Metodos-Numericos/blob/master/Images/output_37_0.png)
     
-
+[ec1]: http://chart.apis.google.com/chart?cht=tx&chl=m=\frac{m_0}{\sqrt{1-{\frac{v^2}{c^2}}}}
