@@ -3,9 +3,7 @@ Sea la ecuación:
 
 ![ec1]
 
-$$\begin{equation}f(x)=0\end{equation}$$
-
-de la cual se desea encontrar la raiz real $\bar{x}$.
+de la cual se desea encontrar la raiz real ![\bar{x}].
 
 
 **Paso 1:** Hay que transformar la ecuación anterior a una forma equivalente:
@@ -486,3 +484,4 @@ plt.show()
 ![png](https://github.com/css-umar/Metodos-Numericos/blob/master/Images/output_37_0.png)
     
 [ec1]: http://chart.apis.google.com/chart?cht=tx&chl=f(x)=0
+[\bar{x}]: http://chart.apis.google.com/chart?cht=tx&chl=\bar{x}
