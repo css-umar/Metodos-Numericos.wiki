@@ -1,6 +1,8 @@
 # Método del Punto Fijo
 Sea la ecuación:
 
+{{math|''f''(''x'') {{=}} ''0''}}
+
 ![ec1]
 
 de la cual se desea encontrar la raiz real ![\bar{x}].
