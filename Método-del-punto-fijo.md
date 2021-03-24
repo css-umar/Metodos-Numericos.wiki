@@ -1,11 +1,11 @@
 # Método del Punto Fijo
 Sea la ecuación:
 
-:<math>f(x)=0</math>
+<math>f(x)=x^2</math>
 
 ![ec1]
 
-de la cual se desea encontrar la raiz real ![\bar{x}] :<math>\bar{x}</math>.
+de la cual se desea encontrar la raiz real ![\bar{x}].
 
 
 **Paso 1:** Hay que transformar la ecuación anterior a una forma equivalente:
