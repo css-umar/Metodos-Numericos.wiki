@@ -5,7 +5,7 @@ Sea la ecuación:
 
 ![ec1]
 
-de la cual se desea encontrar la raiz real ![\bar{x}].
+de la cual se desea encontrar la raiz real ![\bar{x}] <math>\bar{x}</math>.
 
 
 **Paso 1:** Hay que transformar la ecuación anterior a una forma equivalente:
