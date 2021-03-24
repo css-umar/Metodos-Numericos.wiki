@@ -1,7 +1,7 @@
 # Método del Punto Fijo
 Sea la ecuación:
 
-{{math|''f''(''x'') {{=}} ''0''}}
+<math>f(x)=0</math>
 
 ![ec1]
 
