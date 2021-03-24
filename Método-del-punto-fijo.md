@@ -1,7 +1,13 @@
-# Método del Punto Fijo
-Sea la ecuación:
+<script src="https://polyfill.io/v3/polyfill.min.js?features=es6"></script>
+<script type="text/javascript" id="MathJax-script" async
+  src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js">
+</script>
 
-<math>f(x)=x^2</math>
+# Método del Punto Fijo
+
+When \(a \ne 0\), there are two solutions to \(ax^2 + bx + c = 0\) and they are
+$$x = {-b \pm \sqrt{b^2-4ac} \over 2a}.$$
+Sea la ecuación:
 
 ![ec1]
 
